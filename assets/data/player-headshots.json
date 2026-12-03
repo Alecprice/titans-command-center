@@ -2,9 +2,9 @@
   "ok": true,
   "team": "TEN",
   "season": 2026,
-  "generatedAt": "2026-12-02T09:26:36.620450+00:00",
-  "rosterRows": 101,
-  "headshotCount": 99,
+  "generatedAt": "2026-12-03T13:51:31.519092+00:00",
+  "rosterRows": 99,
+  "headshotCount": 97,
   "coveragePct": 98.0,
   "omittedCount": 2,
   "omissionReasons": {
@@ -44,18 +44,6 @@
       "gsisId": "00-0038121",
       "espnId": "4369835",
       "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/mu0hxi4ydqjoiqigfkxq",
-      "imageHost": "static.www.nfl.com",
-      "source": "nflverse roster headshot (NFL/ESPN)"
-    },
-    {
-      "name": "Bishop Fitzgerald",
-      "normalizedName": "bishopfitzgerald",
-      "number": "34",
-      "position": "DB",
-      "status": "TRD",
-      "gsisId": "00-0040914",
-      "espnId": "5151810",
-      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zwvgypmxdepwclfbylft",
       "imageHost": "static.www.nfl.com",
       "source": "nflverse roster headshot (NFL/ESPN)"
     },
@@ -596,18 +584,6 @@
       "gsisId": "00-0036511",
       "espnId": "4371940",
       "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tvlzecsg3fucyc52jewr",
-      "imageHost": "static.www.nfl.com",
-      "source": "nflverse roster headshot (NFL/ESPN)"
-    },
-    {
-      "name": "Mohamoud Diabate",
-      "normalizedName": "mohamouddiabate",
-      "number": "44",
-      "position": "LB",
-      "status": "TRC",
-      "gsisId": "00-0038711",
-      "espnId": "4567403",
-      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/j39qrvxutigqitawwn91",
       "imageHost": "static.www.nfl.com",
       "source": "nflverse roster headshot (NFL/ESPN)"
     },
