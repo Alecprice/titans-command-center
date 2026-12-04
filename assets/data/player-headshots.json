@@ -2,7 +2,7 @@
   "ok": true,
   "team": "TEN",
   "season": 2026,
-  "generatedAt": "2026-12-03T13:51:31.519092+00:00",
+  "generatedAt": "2026-12-04T19:54:31.503449+00:00",
   "rosterRows": 99,
   "headshotCount": 97,
   "coveragePct": 98.0,
@@ -110,7 +110,7 @@
     {
       "name": "Jakob Robinson",
       "normalizedName": "jakobrobinson",
-      "number": "43",
+      "number": "39",
       "position": "DB",
       "status": "DEV",
       "gsisId": "00-0040559",
@@ -542,7 +542,7 @@
     {
       "name": "Jimmy Ciarlo",
       "normalizedName": "jimmyciarlo",
-      "number": "46",
+      "number": "44",
       "position": "LB",
       "status": "DEV",
       "gsisId": "00-0039277",
@@ -1118,7 +1118,7 @@
     {
       "name": "James Proche",
       "normalizedName": "jamesproche",
-      "number": "37",
+      "number": "85",
       "position": "WR",
       "status": "DEV",
       "gsisId": "00-0036133",
