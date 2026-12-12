@@ -2,9 +2,9 @@
   "ok": true,
   "team": "TEN",
   "season": 2026,
-  "generatedAt": "2026-12-11T04:46:36.644915+00:00",
-  "rosterRows": 99,
-  "headshotCount": 97,
+  "generatedAt": "2026-12-12T04:31:20.727308+00:00",
+  "rosterRows": 98,
+  "headshotCount": 96,
   "coveragePct": 98.0,
   "omittedCount": 2,
   "omissionReasons": {
@@ -252,6 +252,18 @@
       "source": "nflverse roster headshot (NFL/ESPN)"
     },
     {
+      "name": "Cam Horsley",
+      "normalizedName": "camhorsley",
+      "number": "96",
+      "position": "DL",
+      "status": "DEV",
+      "gsisId": "00-0040517",
+      "espnId": "4431147",
+      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qkqi0v4jvakwbxk8vhct",
+      "imageHost": "static.www.nfl.com",
+      "source": "nflverse roster headshot (NFL/ESPN)"
+    },
+    {
       "name": "Jackie Marshall",
       "normalizedName": "jackiemarshall",
       "number": "96",
@@ -368,18 +380,6 @@
       "gsisId": "00-0033902",
       "espnId": "2982313",
       "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/stliqjffwdmbpl0xvsqk",
-      "imageHost": "static.www.nfl.com",
-      "source": "nflverse roster headshot (NFL/ESPN)"
-    },
-    {
-      "name": "Timmy Horne",
-      "normalizedName": "timmyhorne",
-      "number": "94",
-      "position": "DL",
-      "status": "CUT",
-      "gsisId": "00-0037585",
-      "espnId": "4045701",
-      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oyicb9r9spccby8tpsxg",
       "imageHost": "static.www.nfl.com",
       "source": "nflverse roster headshot (NFL/ESPN)"
     },
@@ -572,18 +572,6 @@
       "gsisId": "00-0040920",
       "espnId": "4833031",
       "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/m7c9h4uhxtkcsi6zipfc",
-      "imageHost": "static.www.nfl.com",
-      "source": "nflverse roster headshot (NFL/ESPN)"
-    },
-    {
-      "name": "Milo Eifler",
-      "normalizedName": "miloeifler",
-      "number": "45",
-      "position": "LB",
-      "status": "CUT",
-      "gsisId": "00-0036511",
-      "espnId": "4371940",
-      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tvlzecsg3fucyc52jewr",
       "imageHost": "static.www.nfl.com",
       "source": "nflverse roster headshot (NFL/ESPN)"
     },
@@ -835,7 +823,7 @@
       "status": "ACT",
       "gsisId": "00-0027114",
       "espnId": "12701",
-      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uicxa9bwvrenvcwnoklm",
+      "headshotUrl": "https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pkwgvykrrxnqvklugnqn",
       "imageHost": "static.www.nfl.com",
       "source": "nflverse roster headshot (NFL/ESPN)"
     },
