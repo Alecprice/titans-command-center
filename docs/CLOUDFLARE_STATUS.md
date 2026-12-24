@@ -1,7 +1,7 @@
 # Cloudflare deployment status
 
 - Status: **quality gate failed before Cloudflare deploy**
-- Source commit: `a2bb08242d319781aeb097e02e7eba487f085ea8`
+- Source commit: `00da81d4b859023057c2d77c556696f2a4fca263`
 - Quality gate: failure
 - Cloudflare credentials available: true
 - Source still current main: unknown
@@ -29,64 +29,64 @@
 - Player headshot browser regression: skipped
 - Production URL: https://titans.alecjprice.com
 - Rollback Worker URL: existing deployment remains unchanged
-- Recorded: 2026-12-23T18:14:56Z
+- Recorded: 2026-12-24T17:56:43Z
 
 ## Quality gate failure context
 
 ```text
 
 --- tail ---
-✔ all configured free ticket providers run in parallel instead of fallback order (0.644234ms)
-✔ ticket price groups always progress cheapest to most expensive (1.67526ms)
-✔ SeatGeek event summaries normalize and sort by lowest price first (1.760644ms)
-✔ ticket purchase URLs fail closed to the official SeatGeek Titans page (0.233179ms)
-✔ Ticket Center explains comparison scope instead of inventing individual seat listings (7.182181ms)
-✔ Ticket Center is first-class, searchable, PWA packaged, and in responsive production coverage (1.357528ms)
-✔ Home has a prominent Ticket Finder entry without changing the five-action mobile dock (0.847892ms)
-✔ transaction chronology is newest-first without trusting provider order (1.383475ms)
-✔ equal transaction dates keep source order stable (0.184735ms)
-✔ latest transaction requires a real date instead of promoting an undated row (0.18813ms)
-✔ shared runtime publishes the canonical transaction chronology helpers (0.261108ms)
-✔ base Home and Transactions normalize transaction truth through core ownership (0.218371ms)
-✔ Transactions enhancement sorts rows before rendering while preserving fail-soft behavior (0.140874ms)
-✔ Fantasy latest move uses shared chronology and only dated fallback rows (0.17376ms)
-✔ transaction chronology repair adds no provider persistence or lifecycle owner (0.337553ms)
-✔ transaction calendar dates preserve the supplied date instead of browser-local rollover (21.994886ms)
-✔ transaction feed refresh timestamp is explicitly Nashville time (0.240475ms)
-✔ transaction calendar formatter keeps invalid and missing dates safe (0.171792ms)
-✔ fan, player, team-room, source-activity and responsive assets are loaded (3.125415ms)
-✔ service worker keeps API responses out of cache and versions current shell (0.380288ms)
-✔ core router degrades malformed dates and render failures instead of trapping navigation (0.457544ms)
-✔ shared feed time helpers never expose NaN labels (0.298632ms)
-✔ fan-facing base pages prefer live/backup language over storage implementation jargon (0.3186ms)
-✔ roster team-room switcher has plain button semantics, keyboard cycling and safe source links (0.381139ms)
-✔ rich player pages use the server player endpoint (0.295738ms)
-✔ fan status UI uses reader-friendly coverage language instead of implementation jargon (0.253564ms)
-✔ source activity distinguishes checked rows from new rows in fan-readable language (0.245093ms)
-✔ production data runtime no longer carries the retired warehouse adapter (1.517092ms)
-✔ visual archive uses audited metadata instead of ambiguous legacy aliases (1.719918ms)
-✔ responsive layer covers phone, tablet and wide desktop and hides unverified legacy first paint (0.347031ms)
-✔ visual source registry includes official, specialist and Wikipedia cross-checks (1.080515ms)
-✔ active visual catalog never uses quarantined legacy aliases (0.39119ms)
-✔ representative and composite art cannot masquerade as exact official logos (1.992105ms)
-✔ 2018 is treated as a uniform and wordmark change, not a new primary logo (0.288666ms)
-✔ Tennessee Oilers transition preserves alternate-logo nuance (0.245427ms)
-✔ current Shield receives exact current-brand treatment (0.15291ms)
-✔ Week 1 opponent intel records a Sep 6 source audit without inventing new football facts (0.927705ms)
-✔ Sep 6 audit preserves the qualified kicker and availability truth boundaries (0.340328ms)
-✔ Sep 6 audit preserves exact Week 1 game identity and official-source bounds (0.30727ms)
-✔ Week 1 opponent intelligence matches the scheduled Jets opener (0.761478ms)
-✔ opponent roster spine uses post-cutdown active-roster evidence (0.918948ms)
-✔ source truth qualifies stale unofficial depth-chart claims (0.37591ms)
-✔ pre-game-week availability cannot masquerade as an injury designation (1.165429ms)
-✔ consumer clones cannot mutate the frozen source snapshot (0.661666ms)
-✔ external workflow actions are pinned to immutable commit SHAs (2.809479ms)
-✔ Node-powered release workflows explicitly use Node 24 without package-manager caching (0.37354ms)
-✔ security-sensitive workflows retain least-privilege repository permissions (0.37142ms)
-✔ read-only workflow checkouts do not persist repository credentials (0.252838ms)
-✔ Cloudflare status writer syncs to current main before committing its generated report (0.207495ms)
-✔ cancelled Cloudflare releases never publish generated deployment status (0.225819ms)
-✔ critical workflow dependencies stay on the reviewed pinned releases (1.228743ms)
+✔ all configured free ticket providers run in parallel instead of fallback order (0.773834ms)
+✔ ticket price groups always progress cheapest to most expensive (1.144837ms)
+✔ SeatGeek event summaries normalize and sort by lowest price first (1.448159ms)
+✔ ticket purchase URLs fail closed to the official SeatGeek Titans page (0.159688ms)
+✔ Ticket Center explains comparison scope instead of inventing individual seat listings (4.072011ms)
+✔ Ticket Center is first-class, searchable, PWA packaged, and in responsive production coverage (2.622419ms)
+✔ Home has a prominent Ticket Finder entry without changing the five-action mobile dock (0.902506ms)
+✔ transaction chronology is newest-first without trusting provider order (1.300538ms)
+✔ equal transaction dates keep source order stable (0.180669ms)
+✔ latest transaction requires a real date instead of promoting an undated row (0.209022ms)
+✔ shared runtime publishes the canonical transaction chronology helpers (0.232026ms)
+✔ base Home and Transactions normalize transaction truth through core ownership (0.207219ms)
+✔ Transactions enhancement sorts rows before rendering while preserving fail-soft behavior (0.134881ms)
+✔ Fantasy latest move uses shared chronology and only dated fallback rows (0.140249ms)
+✔ transaction chronology repair adds no provider persistence or lifecycle owner (0.344323ms)
+✔ transaction calendar dates preserve the supplied date instead of browser-local rollover (19.227314ms)
+✔ transaction feed refresh timestamp is explicitly Nashville time (0.183193ms)
+✔ transaction calendar formatter keeps invalid and missing dates safe (0.126088ms)
+✔ fan, player, team-room, source-activity and responsive assets are loaded (2.133932ms)
+✔ service worker keeps API responses out of cache and versions current shell (0.22861ms)
+✔ core router degrades malformed dates and render failures instead of trapping navigation (0.319867ms)
+✔ shared feed time helpers never expose NaN labels (0.193138ms)
+✔ fan-facing base pages prefer live/backup language over storage implementation jargon (0.274139ms)
+✔ roster team-room switcher has plain button semantics, keyboard cycling and safe source links (0.34831ms)
+✔ rich player pages use the server player endpoint (0.286096ms)
+✔ fan status UI uses reader-friendly coverage language instead of implementation jargon (0.385024ms)
+✔ source activity distinguishes checked rows from new rows in fan-readable language (0.218015ms)
+✔ production data runtime no longer carries the retired warehouse adapter (0.426205ms)
+✔ visual archive uses audited metadata instead of ambiguous legacy aliases (1.202162ms)
+✔ responsive layer covers phone, tablet and wide desktop and hides unverified legacy first paint (0.177565ms)
+✔ visual source registry includes official, specialist and Wikipedia cross-checks (0.708937ms)
+✔ active visual catalog never uses quarantined legacy aliases (0.280228ms)
+✔ representative and composite art cannot masquerade as exact official logos (1.156544ms)
+✔ 2018 is treated as a uniform and wordmark change, not a new primary logo (0.177515ms)
+✔ Tennessee Oilers transition preserves alternate-logo nuance (0.158396ms)
+✔ current Shield receives exact current-brand treatment (0.155241ms)
+✔ Week 1 opponent intel records a Sep 6 source audit without inventing new football facts (0.837849ms)
+✔ Sep 6 audit preserves the qualified kicker and availability truth boundaries (0.296652ms)
+✔ Sep 6 audit preserves exact Week 1 game identity and official-source bounds (0.20789ms)
+✔ Week 1 opponent intelligence matches the scheduled Jets opener (0.962696ms)
+✔ opponent roster spine uses post-cutdown active-roster evidence (0.753904ms)
+✔ source truth qualifies stale unofficial depth-chart claims (0.390943ms)
+✔ pre-game-week availability cannot masquerade as an injury designation (1.092709ms)
+✔ consumer clones cannot mutate the frozen source snapshot (0.678842ms)
+✔ external workflow actions are pinned to immutable commit SHAs (2.752364ms)
+✔ Node-powered release workflows explicitly use Node 24 without package-manager caching (0.334548ms)
+✔ security-sensitive workflows retain least-privilege repository permissions (0.414798ms)
+✔ read-only workflow checkouts do not persist repository credentials (0.299566ms)
+✔ Cloudflare status writer syncs to current main before committing its generated report (0.196072ms)
+✔ cancelled Cloudflare releases never publish generated deployment status (1.117596ms)
+✔ critical workflow dependencies stay on the reviewed pinned releases (0.653324ms)
 ℹ tests 1935
 ℹ suites 0
 ℹ pass 1934
@@ -94,12 +94,12 @@
 ℹ cancelled 0
 ℹ skipped 0
 ℹ todo 0
-ℹ duration_ms 9221.818688
+ℹ duration_ms 8259.728176
 
 ✖ failing tests:
 
 test at tests/player-headshots.test.mjs:9:1
-✖ nflreadpy headshot manifest has useful current Titans coverage (9.433901ms)
+✖ nflreadpy headshot manifest has useful current Titans coverage (7.618087ms)
   AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
   
     assert.ok(names.has('amanihooker'))
